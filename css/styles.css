@@ -1,0 +1,242 @@
+html {
+    box-sizing: border-box;
+    font-size: 62.5%;
+}
+*, *::before, *::after {
+    box-sizing: inherit;
+}
+
+body {
+    font-size: 1.6rem;
+    font-family: 'Roboto', sans-serif;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    line-height: 1.6;
+    margin: 0;
+
+}
+
+:root {
+    --color-primario: hsl(142, 49%, 20%);
+    --color-secundario: #18bc9c;
+    --color-terciario: #37f312;
+    --color-fondo: #5cb7ce;
+    --color-texto: #34495e;
+    --blanco: #a3a521;
+}
+
+/* Títulos */
+.titulo {
+    text-align: center;
+    font-size: 3.8rem;
+    font-family: 'Libre Baskerville', serif;
+}
+.titulo span {
+    display: block;
+    font-size: 2rem;
+    color: var(--color-primario);
+}
+
+.subtitulo {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 3rem;
+}
+
+/* Contenedor */
+.contenedor {
+    max-width: 120rem;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.seccion {
+    margin-top: 4rem;
+    margin-bottom: 4rem;
+}
+
+/* Navegación */
+.nav-bg {
+    background-color: var(--color-secundario);
+}
+
+.navegacion-principal {
+    text-align: center;
+    padding: 1rem;
+}
+
+.navegacion-principal a {
+    display: block;
+    color: var(--blanco);
+    text-decoration: none;
+    font-size: 2rem;
+    font-weight: 700;
+    padding: 1.2rem;
+    transition: 0.3s ease-in-out;
+}
+.navegacion-principal a:hover {
+    background-color: var(--color-primario);
+    color: var(--color-secundario);
+}
+
+@media (min-width: 768px) {
+    .navegacion-principal {
+        display: flex;
+        justify-content: space-between;
+    }
+    .navegacion-principal a {
+        margin: 0 2rem;
+        display: inline-block;
+    }
+}
+
+/* Hero */
+.hero {
+    background-image: url('../freelancer.jpg');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 450px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero::before {
+    content: "";
+    background-color: rgba(0,0,0,0.6);
+    position: absolute;
+    inset: 0;
+}
+
+.contenido-hero {
+    position: relative;
+    color: var(--blanco);
+    text-align: center;
+}
+
+.ubicacion {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    align-items: center;
+}
+
+/* Botón */
+.boton {
+    background-color: var(--color-primario);
+    color: var(--blanco);
+    padding: 1rem 3rem;
+    font-size: 2rem;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-weight: bold;
+    border-radius: .5rem;
+    width: 50%;
+    margin: 1rem auto;
+    text-align: center;
+    border: none;
+    display: block;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.boton:hover {
+    background-color: var(--color-secundario);
+}
+
+@media (min-width: 768px) {
+    .boton {
+        width: auto;
+    }
+}
+
+/* Servicios */
+.servicios-grid {
+    display: grid;
+    gap: 3rem;
+}
+
+@media (min-width: 768px) {
+    .servicios-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.servicio {
+    background: var(--blanco);
+    padding: 2rem;
+    border-radius: 1rem;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Formulario */
+.formulario fieldset {
+    border: none;
+    padding: 2rem;
+    background-color: var(--blanco);
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.campo {
+    margin-bottom: 2rem;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: .5rem;
+    font-weight: bold;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    padding: 1rem;
+    border-radius: .5rem;
+    border: 1px solid #ccc;
+}
+
+textarea {
+    min-height: 12rem;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 2rem;
+    margin-top: 4rem;
+    background-color: var(--color-primario);
+    color: var(--blanco);
+}
+/* === Mis Servicios === */
+.servicios {
+    display: grid;
+    grid-template-columns: 1fr; /* Móvil */
+    row-gap: 2rem;
+    margin-top: 4rem;
+}
+
+@media (min-width: 768px) {
+    .servicios {
+        grid-template-columns: repeat(3, 1fr); /* 3 columnas */
+        column-gap: 2rem;
+        /*row-gap: 2rem;*/
+    }
+}
+
+.icono-circulo {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-color: var(--color-secundario);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto 1rem;
+}
+.icono-circulo svg {
+    width: 40px;
+    height: 40px;
+}
